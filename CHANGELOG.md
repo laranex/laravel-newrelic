@@ -2,7 +2,7 @@
 
 All notable changes to `laravel-newrelic` will be documented in this file
 
-## v4.0.0 - Unreleased
+## v4.0.0 - 2026-12-23
 
 Versions 2 and 3 were skipped so that every Laranex package shares the v4 major.
 
